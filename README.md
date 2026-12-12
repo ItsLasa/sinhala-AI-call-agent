@@ -2,6 +2,7 @@
 
 Starter backend for a Vapi-powered business receptionist. Vapi handles real-time calling, transcription, the LLM/voice pipeline and call orchestration. This Node service handles a callback-request tool and call-event webhooks.
 
+
 ## Stack
 
 - Vapi: call orchestration and inbound phone routing
